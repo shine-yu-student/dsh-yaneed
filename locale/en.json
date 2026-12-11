@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "We-need reasoning guard",
+    "description": "Keeps DeepSeek-family models in the We-need chain-of-thought style. Adds a style contract to the system prompt, rewrites Let-me/Let's fallbacks in streamed reasoning to We need, and sends at most one corrective nudge per turn. Only matching provider or model ids are affected; configure providerPattern to widen or narrow the match."
+  }
+}

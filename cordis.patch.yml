@@ -1,0 +1,8 @@
+# Adds the We-need reasoning guard to this profile.
+# Config keys (all optional): providerPattern, prompt, promptOrder,
+# normalizeStream, ensureStart, correctiveInjection, injectionCooldownTurns,
+# maxInjectionsPerSession, correctiveText.
+- insert:
+    - id: we-need-reasoning
+      name: '@local/we-need-reasoning'
+      config: {}

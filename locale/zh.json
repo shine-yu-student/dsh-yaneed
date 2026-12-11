@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "We-need 思维链稳定器",
+    "description": "让 DeepSeek 系列模型稳定使用 We-need 思维链。向系统提示词注入风格约定，把流式推理中的 Let me/Let's 回退改写为 We need，并且每轮最多发送一次纠正提示。仅影响匹配的 provider 或 model id，可用 providerPattern 调整匹配范围。"
+  }
+}
